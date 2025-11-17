@@ -1,16 +1,21 @@
 ## Hi there 👋
 
-<!--
-**Jappe42/Jappe42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m Jappe, an application development student from Belgium, currently exploring the wide universe of software one small project at a time.
 
-Here are some ideas to get you started:
+I love building things that are fun, practical, or just interesting enough to make me wonder “What if…?”
+Right now I’m learning a lot, experimenting even more, and trying to level up one project at a time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 What I’m into
+
+- Python
+- Web development & SQL
+- Small creative coding projects
+- Games & gamified learning
+- Cosmic aesthetics, sci-fi, and fandom-fuelled ideas
+- Anything that teaches me something new
+
+## ⭐ Fun facts
+
+- Certified Punk Rocker (the fandom kind)
+- I drink thee, not cofee
+- Travler and scientist
