@@ -18,4 +18,4 @@ Right now I’m learning a lot, experimenting even more, and trying to level up 
 
 - Certified Punk Rocker (the fandom kind)
 - I drink thee, not cofee
-- Travler and scientist
+- Traveler and scientist
