@@ -16,6 +16,5 @@ Right now I’m learning a lot, experimenting even more, and trying to level up 
 
 ## ⭐ Fun facts
 
-- Certified Punk Rocker (the fandom kind)
 - I drink thee, not cofee
-- Traveler and scientist
+- Born traveler and discoverer
